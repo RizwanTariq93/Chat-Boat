@@ -6,7 +6,7 @@ def get_base64_image(image_path):
     with open(image_path, "rb") as img:
         return base64.b64encode(img.read()).decode()
 
-img_base64 = get_base64_image("F:\\Chat Boat\\Rizwan.jpg")
+img_base64 = get_base64_image("./Rizwan.jpg")
 
 # ========== CSS ========== python -m streamlit run "F:\Chat Boat\chat.py"
 st.markdown("""
